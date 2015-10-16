@@ -1,4 +1,4 @@
-O Começo de Tudo
+O Começo..
 
 Agestão de dados não se resume a um único ponto de vista nem a poucos procedimentos tecnológicos de manuseio dos dados.
 
